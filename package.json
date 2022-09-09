@@ -1,0 +1,12 @@
+{
+  "name": "auroradocs",
+  "version": "0.1.0",
+  "description": "Personal Markdown enhancer focusing on tags, moods, and link hygiene.",
+  "main": "src/report.js",
+  "scripts": {
+    "analyze": "node src/report.js"
+  },
+  "type": "commonjs",
+  "author": "devlinhy",
+  "license": "MIT"
+}
